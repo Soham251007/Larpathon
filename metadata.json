@@ -2,5 +2,7 @@
   "name": "BEDBORNE",
   "description": "A hand-inked gothic Souls-like Metroidvania about fighting through a giant bed kingdom to wake up for morning class.",
   "requestFramePermissions": [],
-  "majorCapabilities": []
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
